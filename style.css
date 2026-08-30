@@ -1,0 +1,95 @@
+/* Base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Iowan Old Style", "Times New Roman", serif;
+  line-height: 1.6;
+  color: #2b2b28;
+  background-color: #ece7e0;
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Header */
+header {
+  padding: 60px 0 20px;
+  border-bottom: 1px solid #d4cfc6;
+  margin-bottom: 20px;
+}
+
+.header-img {
+  display: block;
+  max-width: 180px;
+  height: auto;
+  margin-bottom: 30px;
+}
+
+header h1 {
+  margin-bottom: 0;
+}
+
+nav a {
+  margin-right: 20px;
+  text-decoration: none;
+  color: #5c574f;
+  font-size: 0.95rem;
+}
+
+nav a:hover {
+  color: #2b2b28;
+  text-decoration: underline;
+}
+
+/* Sections */
+
+#about {
+  margin-bottom: 40px;
+}
+
+section {
+  margin-bottom: 60px;
+}
+
+section h2 {
+  font-size: 1.4rem;
+  margin-bottom: 15px;
+}
+
+section p {
+  font-size: 1rem;
+  color: #3a352f;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 30px 0;
+  border-top: 1px solid #d4cfc6;
+  color: #8a8377;
+  font-size: 0.85rem;
+}
+
+/* List */
+
+ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+ul li {
+  position: relative;
+  padding-left: 20px;
+  margin-bottom: 12px;
+}
+
+ul li::before {
+  content: "•";
+  position: absolute;
+  left: 0;
+  color: #8a8377;
+}
