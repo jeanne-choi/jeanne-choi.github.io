@@ -53,7 +53,9 @@
   </main>
 
   <footer>
-    <p>&copy; 2026 Jeanne Choi</p>
+    <p class="notes" aria-hidden="true">♪♫♪</p>
+    <p>&copy; <span id="year">2026</span> Jeanne Choi</p>
+    <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
   </footer>
 
 </body>   
